@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Control de Gastos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>Control de Gastos</h1>
+
+        <section class="tarjeta">
+            <h2>Agregar gasto</h2>
+
+            <form id="formGasto">
+                <input type="text" id="nombre" placeholder="Nombre del gasto">
+
+                <input type="number" id="monto" placeholder="Monto">
+
+                <input type="text" id="categoria" placeholder="Categoría">
+
+                <input type="date" id="fecha">
+
+                <button type="submit">Guardar gasto</button>
+            </form>
+        </section>
+
+        <section class="tarjeta">
+            <h2>Listado de gastos</h2>
+
+            <p id="total">Total gastado: $0</p>
+
+            <div id="listaGastos"></div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
